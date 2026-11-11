@@ -1,16 +1,23 @@
-# extrack
+# Extrack
 
-Extra Curricular Activity Log
+**Extra Curricular Activity Log**, a mobile app that replaces paper records for student extracurricular activities.
 
-## Getting Started
+Silver Award, INVIDE 2026 (International Virtual Expo of Innovation Product and System Design, UniMAP). Developed solo.
 
-This project is a starting point for a Flutter application.
+## Features
+- Students log activities with photo proof
+- Location and weather-based activity suggestions
+- Voting on activity ideas
+- Activity points for each student
+- Web admin panel to manage activities
+- Automatic PDF certificates and reports ready for signing
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
+- Flutter (Dart)
+- Firebase Authentication and Cloud Firestore
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Status
+Configuration files only for now. Full source code upload in progress.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+**Mohamad Danish bin Mahfoz** · github.com/AstroBoiiiii
